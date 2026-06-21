@@ -244,6 +244,3 @@ O(N log N)
 
 Do dữ liệu được nhóm theo cardId và sắp xếp theo thời gian trước khi kiểm tra giao dịch lân cận.
 
-```
-
-```
